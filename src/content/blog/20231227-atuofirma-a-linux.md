@@ -17,9 +17,9 @@ https://firmaelectronica.gob.es/Home/Descargas.html
 ## Problema amb certificats
 
 Una vegada instal·lat vaig provar de signar un document però no em mostrava cap dels certificats instal·lats.
-Tenia els certificats instal·lats al navegador Brave per a accerir a les pàgines d'administració pública.
+Tenia els certificats instal·lats al navegador Brave per a accedir a les pàgines d'administració pública.
 
-Després de fer-hi moltes voltes vaig saber que AutoFirma, per defecte, va a cercar-los dins el magatzem del navegador Firefox.
+Després de fer-hi moltes voltes vaig saber que AutoFirma, per defecte, va a cercar-los dins el magatzem de Firefox, no dins del navegador que tenguis per defecte (Brave, en el meu cas).
 
 ## Solució
 
