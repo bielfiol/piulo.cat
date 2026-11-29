@@ -10,7 +10,7 @@ Necessitava convertir un arxiu PDF a imatges. Cercant per la xarxa he trobat un 
 
 Des d’Ubuntu 20.04, sols he hagut d’executar la següent instrucció des d’un terminal:
 
-```bash
+```bash frame="none"
 pdftoppm -jpeg -r 300 input.pdf output
 ```
 

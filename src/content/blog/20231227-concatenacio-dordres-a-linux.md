@@ -10,13 +10,13 @@ heroImage: '../../assets/terminal.png'
 
 Amb el caràcter `|` podem fer que la sortida de la primera ordre es converteixi en entrada de la segona.
 
-```bash
+```bash frame="none"
 ordre1 | ordre2
 ```
 
 Per exemple:
 
-```bash
+```bash frame="none"
 ls | more
 dpkg --list | grep gnome
 ```
@@ -25,13 +25,13 @@ dpkg --list | grep gnome
 
 En aquest cas farà que les ordres s’executin alhora.
 
-```bash
+```bash frame="none"
 ordre1 & ordre2
 ```
 
 També podem fer servir `&` per executar una ordre i que el procés s’executi mentre seguim treballant a la terminal.
 
-```bash
+```bash frame="none"
 ordre &
 ```
 
@@ -39,7 +39,7 @@ ordre &
 
 Amb `||` la segona ordre s’executarà si ha fallat la primera ordre.
 
-```bash
+```bash frame="none"
 ordre1 || ordre2
 ```
 
@@ -47,13 +47,13 @@ ordre1 || ordre2
 
 La segona ordre sols s’executarà si la primera ordre acaba amb èxit.
 
-```bash
+```bash frame="none"
 ordre1 && ordre2
 ```
 
 Exemple:
 
-```bash
+```bash frame="none"
 sudo apt update && sudo apt upgrade
 ```
 
@@ -61,6 +61,6 @@ sudo apt update && sudo apt upgrade
 
 Amb `;` la segona ordre s’executarà independentment que la primera ordre hagi tengut èxit o no.
 
-```bash
+```bash frame="none"
 ordre1 ; ordre2
 ```

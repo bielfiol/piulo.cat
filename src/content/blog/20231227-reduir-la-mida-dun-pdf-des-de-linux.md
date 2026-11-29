@@ -8,7 +8,7 @@ heroImage: '../../assets/terminal.png'
 
 Moltes vegades he de pujar arxius al registre digital d’administracions públiques i hi ha certes limitacions quant a la mida dels arxius (en el moment d’escriure l’entrada la limitació són 5 arxius que no poden excedir de 10 MB i el total d’arxius no pot superar els 15 MB).
 
-```bash
+```bash frame="none"
 gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/ebook -dQUIET -dBATCH -sOutputFile=pdf_reduit.pdf pdf_original.pdf
 ```
 
